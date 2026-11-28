@@ -1,0 +1,8 @@
+name = "Cobble Journey"
+filename = "cobblejourney-0.1.0.jar"
+side = "both"
+
+[download]
+url = "https://github.com/TalmagePotts/cobble-journey-pack/releases/download/v0.1.0-4d3faa0/cobblejourney-0.1.0.jar"
+hash-format = "sha512"
+hash = "b5530ac545df73544456780a27f37adbb8d26ae30122c9090c0995f1e4a1e425e7319cf3c9892663c3a56c09e7004d57b89de2721f733e81c5650e13bbce2f2d"
