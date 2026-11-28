@@ -42,6 +42,11 @@ Just start the instance. If the server has been updated, the small window appear
 - **Where are your friends?** The bar at the top of the screen has a dot for each of them, in the direction they are. Look toward a dot to see their name and distance.
 - **Hunting a Pokémon?** Type `/journey find pikachu` (any Pokémon): the routes and towns where it lives, how rare it is there, and which way to go.
 - **Daily requests:** every town has a new request each day from one of its residents, with a good reward. Type `/journey requests` to see who's asking where.
+- **Training Dojo** (Stonepass, Cinderport, Frostpeak): leave up to two Pokémon with the Dojo Master. They train while you're away, even offline: about 1.5 levels an hour, never past your level cap, plus EVs in a stat you choose. You pay when you pick them up ($100 plus $100 a level).
+- **People with something for you:** traders who swap a Pokémon for their nicknamed one, Sal's $500 Magikarp in Tidewater, a fossil from the Stonepass museum after your first badge, a Hitmonlee or Hitmonchan in Dustmesa, a Lapras from Captain Nils and a Togepi from Wisteria after their first favours. Pokédex aides (Stonepass, the Psychic town, Cinderport) reward you as you catch more kinds of Pokémon, up to a Master Ball. Move tutors (Voltcrest, the Psychic town, Frostpeak) teach moves no TM gives.
+- **Items on the routes:** Poké Balls lying along the routes are items for you to pick up: walk onto one. Some are hidden and only sparkle when you're right next to them. Everyone gets their own.
+- **Rematches:** sneak and talk to a route trainer you've beaten for a rematch, once a day: stronger, and they pay again. Once you're Champion, gym leaders take rematches with their full teams.
+- **Trainer Card:** `/journey card` shows your badges, Pokédex, money and play time (`/journey card <name>` for a friend's). `/journey halloffame` lists the teams that beat the Champion.
 - **Your lead Pokémon:** the one you pick with the arrow keys in the party bar goes out first in trainer and gym battles.
 - **A move went missing after a TM?** With four moves already known, the new one goes to the spares: open the Pokémon's summary, go to **Moves**, click a move and pick it.
 

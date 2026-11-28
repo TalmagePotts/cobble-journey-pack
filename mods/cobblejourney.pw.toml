@@ -3,6 +3,6 @@ filename = "cobblejourney-0.1.0.jar"
 side = "both"
 
 [download]
-url = "https://github.com/TalmagePotts/cobble-journey-pack/releases/download/v0.1.0-c0ef108/cobblejourney-0.1.0.jar"
+url = "https://github.com/TalmagePotts/cobble-journey-pack/releases/download/v0.1.0-2390627/cobblejourney-0.1.0.jar"
 hash-format = "sha512"
-hash = "bf55959c54fdf66eb444c4159c61a2222247046cb76ff7129a5303bb8e3ea7c9e832aed981b9e2c0e7c72a5ff7c597310b17048e08b66fc40ce86641846d1d8c"
+hash = "a86fd89fc5fc37b2515aa993fcd67aee2c6abf6bcf10695832f20667f1f58fc3545a33ac435f97dadceb64a1543bb12126ae0a1282b119ac66809803e45c3b98"

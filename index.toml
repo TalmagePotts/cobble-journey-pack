@@ -22,7 +22,7 @@ metafile = true
 
 [[files]]
 file = "mods/cobblejourney.pw.toml"
-hash = "6fceec5ea37e697d938d9632a9117d37870b2089cadebb028a6a91804da2654b"
+hash = "f214f1965a21dff8b046343aefd515a299991f1f096fdf41624718805ea4cc32"
 metafile = true
 
 [[files]]
