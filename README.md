@@ -34,6 +34,11 @@ Just start the instance. If the server has been updated, the small window appear
 ## Handy in game
 
 - **Wear your backpack:** hold it and right-click to open it, then press **Equip Backpack**. You can also place it on the ground and right-click it. Press **B** to open it while you wear it.
+- **Out of room?** Sneak and use any PC (every Pokémon Center has one) to open your **Item Box**: your own storage with several pages, the same at every PC. Its bottom row turns the page, puts away everything in your bag (not your hotbar) and tidies the page.
+- **Bigger backpack:** the Poké Marts sell backpack tier upgrades (Iron from 2 badges, then Gold, Diamond and Netherite). Fit them in order from the backpack's own screen. Shulker boxes are in every Mart from 3 badges.
+- **Pockets full of cobblestone?** Sneak and talk to a Mart clerk to sell all your junk (cobblestone, dirt, bones, string...) in one go.
+- **Legendary Pokémon:** type `/journey legends` to see which ones you can find, roughly where, and what's in the way (badges, or trainers guarding them). Walk up to its altar and it appears just for you. Catch it and it's yours; knock it out and it comes back the next day. Bring Ultra Balls!
+- **Whirl Island:** ten trainers in a row up the island's path, with no healing in between. Lose one, or leave the island, and you start again from the first.
 - **Where are your friends?** The bar at the top of the screen has a dot for each of them, in the direction they are. Look toward a dot to see their name and distance.
 - **Hunting a Pokémon?** Type `/journey find pikachu` (any Pokémon): the routes and towns where it lives, how rare it is there, and which way to go.
 - **Daily requests:** every town has a new request each day from one of its residents, with a good reward. Type `/journey requests` to see who's asking where.
