@@ -22,7 +22,7 @@ metafile = true
 
 [[files]]
 file = "mods/cobblejourney.pw.toml"
-hash = "e997532106eef0f53fa8744f5356eb399ea85882ed80960143e6ccca2a53fe4a"
+hash = "2db8ad177922194ba2ed17a8326be211ec2139fb006090e334ed7e748ce8dd4e"
 metafile = true
 
 [[files]]
@@ -124,3 +124,7 @@ metafile = true
 file = "mods/travelersbackpack.pw.toml"
 hash = "fb543e76311a6ae078aa9e5b56c93c2a3b3fba34900809d024c61900db3acf2e"
 metafile = true
+
+[[files]]
+file = "config/travelersbackpack.json5"
+hash = "d28fd7ecbec8f946c230dbf6fbc79b50799e52fcbbe5a0c7e7ee6373f84a3dcb"

@@ -31,6 +31,15 @@ Everything you need to join the Cobble Journey server. Set it up once in Prism L
 
 Just start the instance. If the server has been updated, the small window appears for a few seconds and fetches the new mods before the game opens.
 
+## Handy in game
+
+- **Wear your backpack:** hold it and right-click to open it, then press **Equip Backpack**. You can also place it on the ground and right-click it. Press **B** to open it while you wear it.
+- **Where are your friends?** The bar at the top of the screen has a dot for each of them, in the direction they are. Look toward a dot to see their name and distance.
+- **Hunting a Pokémon?** Type `/journey find pikachu` (any Pokémon): the routes and towns where it lives, how rare it is there, and which way to go.
+- **Daily requests:** every town has a new request each day from one of its residents, with a good reward. Type `/journey requests` to see who's asking where.
+- **Your lead Pokémon:** the one you pick with the arrow keys in the party bar goes out first in trainer and gym battles.
+- **A move went missing after a TM?** With four moves already known, the new one goes to the spares: open the Pokémon's summary, go to **Moves**, click a move and pick it.
+
 ## Something went wrong?
 
 - **"Mod mismatch" or "missing mods" when joining:** close Minecraft and start the instance again so the updater runs.
