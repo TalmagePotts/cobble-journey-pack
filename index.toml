@@ -22,7 +22,7 @@ metafile = true
 
 [[files]]
 file = "mods/cobblejourney.pw.toml"
-hash = "f214f1965a21dff8b046343aefd515a299991f1f096fdf41624718805ea4cc32"
+hash = "86750c6ca162a235800b714cf029f023c72e96cff5e48b392d7bd27aec641f88"
 metafile = true
 
 [[files]]
@@ -82,7 +82,7 @@ metafile = true
 
 [[files]]
 file = "mods/impactor.pw.toml"
-hash = "c596ea90d30e90902ae992b2deea73bf87e0d3707e77fa15f8182fab335effe4"
+hash = "3db4d6fb9084b8fc513fed4ebc9fb86aac02fabf777ef505f43077f42764f2e0"
 metafile = true
 
 [[files]]
@@ -124,6 +124,10 @@ metafile = true
 file = "mods/travelersbackpack.pw.toml"
 hash = "fb543e76311a6ae078aa9e5b56c93c2a3b3fba34900809d024c61900db3acf2e"
 metafile = true
+
+[[files]]
+file = "config/rctmod-server.toml"
+hash = "72518c2dbb72c16d872f22fb841da985772ae04464b52295a2685a8df00a293d"
 
 [[files]]
 file = "config/travelersbackpack.json5"
