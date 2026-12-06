@@ -1,12 +1,12 @@
 name = "Cobble Journey"
 author = "Teapot320"
-version = "0.1.0-635cd3f"
+version = "0.1.0-fcaa755"
 pack-format = "packwiz:1.1.0"
 
 [index]
 file = "index.toml"
 hash-format = "sha256"
-hash = "e8365d248da946118497f67b054830da4fc52a934f25839ddd4789f0195dabe0"
+hash = "5f4bc053d4049183abc089fb6221e9316904185c5cf37f07e73746ead9c75915"
 
 [versions]
 minecraft = "1.21.1"
